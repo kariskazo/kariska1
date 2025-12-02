@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>My Personal Website</title>
+</head>
+
+<body background="images/2.jpg" link="#000" alink="#6DB08B" vlink="#000">
+    <table border="1" align="center" bgcolor="	#F5FFFA" bgcolor="#AFEEEE" " width="80% " height="100px " cellpadding="10px ">
+            <h3 align="center ">
+            <font face="cinzel ">
+                <tr>
+                    <th colspan="5 "><h1><font color="#7BA3A0 ">𝜗ৎ˙˙★ ── Kariez' Canvas ──★ ˙🍓 ̟ !!</font></h1></th>
+                </tr>
+                <tr height="2px " align="center ">
+                    <td><a href="index.html ">🏠<br>Beranda</a></td>
+                    <td><a href="Profil.html ">👤<br>Profil</a></td>
+                    <td><a href="Artikel.html ">📖<br>Artikel</a></td>
+                    <td><a href="Album.html ">📸<br>Album</a></td>
+                    <td><a href="bukutamu.html ">📓<br>Buku tamu</a></td> </tr>
+            </font>
+    </h3>
+    </table>
+    <center>
+    <table border="1 " align="center " bgcolor=" #F5FFFA " bgcolor="#AFEEEE " " width="80% " height="80%" cellpadding="10px ">
+        <h3 align="center ">
+            <font face="cinzel ">
+                <tr>
+                    <th colspan="5 ">
+                        <h5>
+                            <font color="#7BA3A0 ">Terima kasih telah meluangkan waktu untuk mengunjungi personal website ini. Semoga setiap halaman yang Anda jelajahi dapat memberi wawasan, inspirasi, atau sekadar menemani waktu Anda dengan menyenangkan. Saya sangat menghargai
+                                setiap kunjungan, interaksi, dan pesan yang Anda tinggalkan. Website ini saya buat sebagai ruang berbagi—tentang diri saya, pengalaman, hobi, serta momen-momen yang ingin saya abadikan. Jika Anda ingin mengenal lebih jauh,
+                                membaca artikel-artikel terbaru, atau sekadar menyapa melalui buku tamu, saya selalu terbuka untuk terhubung. Sampai jumpa di kunjungan berikutnya! Semoga perjalanan Anda penuh cerita dan kesempatan baru. Terima kasih,
+                                dan tetaplah menjelajah dengan rasa ingin tahu yang tak pernah padam.
+                                <center>
+                                    <fieldset width="50 " align=" center ">
+                                        <legend>
+                                            <h2>Buku Tamu</h2>
+                                        </legend>
+
+
+                                        <form id="guestbook-form ">
+                                            <input type="text " id="name " name="name " placeholder="Nama kamu " required /><br><br>
+                                            <input type="email " id="email " name="email " placeholder="Email kamu " required /><br><br>
+                                            <textarea id="message " name="message " rows="4 " placeholder="Tulis pesan kamu di sini... " required></textarea><br><br>
+
+                                            <button type="submit ">Kirim</button>
+                                        </form>
+
+                                        <div id="messages-container ">
+                                            <!-- Pesan-pesan tamu akan muncul di sini -->
+                                        </div>
+
+                                        <script>
+                                            const form = document.getElementById('guestbook-form');
+                                            const messagesContainer = document.getElementById('messages-container');
+
+                                            form.addEventListener('submit', function(e) {
+                                                        e.preventDefault();
+
+                                                        const name = form.name.value.trim();
+                                                        const email = form.email.value.trim();
+                                                        const message = form.message.value.trim();
+
+                                                        if (name && email && message) {
+                                                            const messageDiv = document.createElement('div');
+                                                            messageDiv.innerHTML = "<strong>" + name + "</strong> (" + email + ")<br>" + message + " <
+                                                            hr > "; messagesContainer.insertBefore(messageDiv, messagesContainer.firstChild); form.reset(); } });
+                                        </script>
+    </table>
+    </fieldset>
+    <table border="1 " align="center " bgcolor=" #F5FFFA " bgcolor="#AFEEEE " " width="80% " height="80% " cellpadding="10px ">
+    <tr>
+                <td colspan="5 " align="center ">
+                    <a href="https://www.instagram.com/r.kav1?igsh=bTRsNHB4anZxbzZj " target="_blank ">
+                        <img src=" images/instagram-removebg-preview.png " width="10% " alt="Instagram "></a>
+                    <a href="https://www.tiktok.com/@kar1skaaa?_r=1&_t=ZS-91sHdcfFHsY " target="_blank "> <img src="images/tiktok-removebg-preview.png " width=" 5% "></a>
+                </td>
+            </tr>
+    </center>
+</body>
+
+</html>
